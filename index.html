@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Morgan Hughes Photography</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      color: #2b2b2b;
+      background-color: #f4f1ec;
+    }
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      background: rgba(255,255,255,0.95);
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #6b4f3b;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    header {
+      background: url('western-hero.jpg') center/cover no-repeat;
+      height: 95vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    header h1 {
+      font-size: 3.5em;
+      margin: 0;
+      letter-spacing: 3px;
+    }
+    header p {
+      font-size: 1.3em;
+      letter-spacing: 1px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background: #6b4f3b;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      margin-top: 20px;
+    }
+    section {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #6b4f3b;
+      margin-bottom: 30px;
+      letter-spacing: 2px;
+    }
+    .about-text {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .pricing {
+      display: grid;
+      gap: 25px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 6px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .card h3 {
+      margin-bottom: 10px;
+      color: #6b4f3b;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #eae6df;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <div>
+    <h1>Morgan Hughes Photography</h1>
+    <p>Western • Mountain • Lifestyle</p>
+    <a href="#contact" class="btn">Book Your Session</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p class="about-text">
+    Western-inspired photography with a clean, natural feel and a touch of mountain lifestyle.
+    I specialize in seniors, families, and lifestyle sessions—capturing authentic moments that feel real, timeless, and true to you.
+  </p>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="gallery">
+    <img src="photo1.jpg">
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+    <img src="photo4.jpg">
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Pricing</h2>
+  <div class="pricing">
+
+    <div class="card">
+      <h3>$50 Session</h3>
+      <p>30 minutes</p>
+      <p>50+ edited images</p>
+    </div>
+
+    <div class="card">
+      <h3>$100 Session</h3>
+      <p>60 minutes</p>
+      <p>100+ edited images</p>
+      <p>Outfit change</p>
+      <p>Optional location change</p>
+    </div>
+
+    <div class="card">
+      <h3>$200 Session</h3>
+      <p>Up to 3 hours</p>
+      <p>All edited images</p>
+      <p>Up to 3 locations</p>
+      <p>Up to 3 outfit changes</p>
+    </div>
+
+    <div class="card">
+      <p><strong>Travel:</strong> Free within 30 miles. Additional distance may include a travel fee.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="text-align:center;">Email: your@email.com</p>
+  <p style="text-align:center;">Instagram: @yourhandle</p>
+  <div style="text-align:center;">
+    <a href="mailto:your@email.com" class="btn">Book Now</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Morgan Hughes Photography</p>
+</footer>
+
+</body>
+</html>
